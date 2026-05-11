@@ -1,0 +1,188 @@
+/* ============================================================
+   hero.css — Hero Section
+   Girly Glow by Lizzy
+   ============================================================ */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    160deg,
+    var(--mint-soft) 0%,
+    var(--beige)     40%,
+    var(--gold-pale) 100%
+  );
+  text-align: center;
+  padding: 120px 40px 80px;
+}
+
+/* ── Floating Background Orbs ── */
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  animation: orb-float 8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.orb-1 {
+  width: 400px; height: 400px;
+  background: rgba(181, 201, 176, 0.35);
+  top: -100px; left: -100px;
+  animation-delay: 0s;
+}
+
+.orb-2 {
+  width: 300px; height: 300px;
+  background: rgba(201, 169, 110, 0.20);
+  bottom: -80px; right: -80px;
+  animation-delay: 2s;
+}
+
+.orb-3 {
+  width: 200px; height: 200px;
+  background: rgba(212, 184, 154, 0.25);
+  top: 40%; left: 60%;
+  animation-delay: 4s;
+}
+
+.orb-4 {
+  width: 150px; height: 150px;
+  background: rgba(181, 201, 176, 0.30);
+  bottom: 20%; left: 10%;
+  animation-delay: 1s;
+}
+
+@keyframes orb-float {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50%       { transform: translateY(-30px) scale(1.05); }
+}
+
+/* ── Logo Mark ── */
+.hero-logo-mark {
+  width: 70px; height: 70px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.70);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(201, 169, 110, 0.30);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 32px;
+  opacity: 0;
+  animation: fade-up var(--duration-slower) var(--ease-smooth) forwards 0.1s;
+}
+
+.hero-logo-mark svg {
+  width: 36px; height: 36px;
+}
+
+/* ── Eyebrow ── */
+.hero-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 28px;
+  opacity: 0;
+  animation: fade-up var(--duration-slower) var(--ease-smooth) forwards 0.3s;
+}
+
+/* ── Title ── */
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: clamp(52px, 7vw, 96px);
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+  opacity: 0;
+  animation: fade-up var(--duration-slower) var(--ease-smooth) forwards 0.5s;
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--sage);
+}
+
+/* ── Title Sub ── */
+.hero-title-sub {
+  font-family: var(--font-serif);
+  font-size: clamp(22px, 3vw, 42px);
+  font-weight: 300;
+  font-style: italic;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+  margin-bottom: 32px;
+  opacity: 0;
+  animation: fade-up var(--duration-slower) var(--ease-smooth) forwards 0.65s;
+}
+
+/* ── Subtitle ── */
+.hero-subtitle {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  color: var(--text-mid);
+  max-width: 460px;
+  line-height: 1.85;
+  margin: 0 auto 52px;
+  opacity: 0;
+  animation: fade-up var(--duration-slower) var(--ease-smooth) forwards 0.8s;
+}
+
+/* ── Buttons ── */
+.hero-btns {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  opacity: 0;
+  animation: fade-up var(--duration-slower) var(--ease-smooth) forwards 1.0s;
+}
+
+/* ── Scroll Indicator ── */
+.hero-scroll {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  opacity: 0;
+  animation: fade-up var(--duration-slower) var(--ease-smooth) forwards 1.3s;
+}
+
+.hero-scroll span {
+  font-family: var(--font-sans);
+  font-size: 9px;
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--text-light);
+}
+
+.scroll-line {
+  width: 1px;
+  height: 50px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  animation: scroll-pulse 2s ease-in-out infinite;
+  order: -1;
+}
+
+@keyframes scroll-pulse {
+  0%, 100% { opacity: 0.4; transform: scaleY(0.8); }
+  50%       { opacity: 1;   transform: scaleY(1); }
+}

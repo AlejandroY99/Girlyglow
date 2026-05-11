@@ -1,0 +1,74 @@
+/* ============================================================
+   variables.css — Design Tokens & CSS Custom Properties
+   Girly Glow by Lizzy
+   ============================================================ */
+
+:root {
+  /* ── Color Palette ── */
+  --sage:         #b5c9b0;
+  --sage-light:   #cddac9;
+  --sage-pale:    #e8f0e6;
+  --mint:         #d4e8d4;
+  --mint-soft:    #eaf4ea;
+  --beige:        #f2ede6;
+  --beige-warm:   #ede5d8;
+  --bone:         #faf7f2;
+  --white:        #ffffff;
+  --gold:         #c9a96e;
+  --gold-light:   #e0c99a;
+  --gold-pale:    #f5eddb;
+  --nude:         #e8d5c4;
+  --nude-warm:    #d4b89a;
+
+  /* ── Text ── */
+  --text-dark:    #3a3530;
+  --text-mid:     #6b635b;
+  --text-light:   #9c9188;
+
+  /* ── Border Radius ── */
+  --radius-xs:   8px;
+  --radius-sm:   12px;
+  --radius-md:   24px;
+  --radius-lg:   40px;
+  --radius-xl:   60px;
+  --radius-full: 9999px;
+
+  /* ── Spacing ── */
+  --space-xs:   8px;
+  --space-sm:   16px;
+  --space-md:   24px;
+  --space-lg:   40px;
+  --space-xl:   60px;
+  --space-2xl:  80px;
+  --space-3xl:  120px;
+
+  /* ── Typography ── */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans:  'Jost', system-ui, sans-serif;
+
+  /* ── Transitions ── */
+  --ease-smooth:  cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-bounce:  cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast:   0.2s;
+  --duration-base:   0.35s;
+  --duration-slow:   0.6s;
+  --duration-slower: 0.9s;
+
+  /* ── Shadows ── */
+  --shadow-sm:  0 4px 16px rgba(181, 201, 176, 0.12);
+  --shadow-md:  0 12px 40px rgba(181, 201, 176, 0.18), 0 4px 12px rgba(201, 169, 110, 0.08);
+  --shadow-lg:  0 30px 60px rgba(181, 201, 176, 0.20), 0 10px 30px rgba(201, 169, 110, 0.12);
+  --shadow-gold: 0 20px 50px rgba(201, 169, 110, 0.40);
+
+  /* ── Glassmorphism ── */
+  --glass-bg:     rgba(255, 255, 255, 0.70);
+  --glass-border: rgba(201, 169, 110, 0.20);
+  --glass-blur:   blur(20px);
+
+  /* ── Z-index scale ── */
+  --z-base:     1;
+  --z-above:    10;
+  --z-floating: 50;
+  --z-nav:      100;
+  --z-cursor:   9999;
+}

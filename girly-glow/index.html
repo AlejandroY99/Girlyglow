@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Girly Glow by Lizzy — Estética premium en CDMX. Faciales, skincare, lashes, nails y glow treatments."/>
+  <title>Girly Glow by Lizzy — Estética Premium</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet"/>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css"/>
+  <link rel="stylesheet" href="css/base.css"/>
+  <link rel="stylesheet" href="css/cursor.css"/>
+  <link rel="stylesheet" href="css/nav.css"/>
+  <link rel="stylesheet" href="css/hero.css"/>
+  <link rel="stylesheet" href="css/services.css"/>
+  <link rel="stylesheet" href="css/about.css"/>
+  <link rel="stylesheet" href="css/gallery.css"/>
+  <link rel="stylesheet" href="css/testimonials.css"/>
+  <link rel="stylesheet" href="css/instagram.css"/>
+  <link rel="stylesheet" href="css/booking.css"/>
+  <link rel="stylesheet" href="css/footer.css"/>
+  <link rel="stylesheet" href="css/animations.css"/>
+  <link rel="stylesheet" href="css/responsive.css"/>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Floating CTA -->
+  <div class="floating-cta" id="floatingCta">
+    <a href="#reservar">
+      <div class="floating-dot"></div>
+      Reservar cita
+    </a>
+  </div>
+
+  <!-- ── NAVIGATION ── -->
+  <nav id="nav">
+    <a href="#" class="nav-logo">Girly <span>Glow</span> by Lizzy</a>
+    <ul class="nav-links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#nosotras">Nosotras</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#testimonios">Reseñas</a></li>
+      <li><a href="#reservar" class="nav-cta">Reservar</a></li>
+    </ul>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#servicios" class="mobile-link">Servicios</a></li>
+      <li><a href="#nosotras" class="mobile-link">Nosotras</a></li>
+      <li><a href="#galeria" class="mobile-link">Galería</a></li>
+      <li><a href="#testimonios" class="mobile-link">Reseñas</a></li>
+      <li><a href="#reservar" class="mobile-link mobile-cta">Reservar cita</a></li>
+    </ul>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="inicio">
+    <!-- Background orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+
+    <!-- Logo mark -->
+    <div class="hero-logo-mark">
+      <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="18" cy="18" r="16" stroke="#c9a96e" stroke-width="0.8"/>
+        <path d="M10 18 Q18 8 26 18 Q18 28 10 18Z" fill="none" stroke="#b5c9b0" stroke-width="1" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="3" fill="#c9a96e" opacity="0.7"/>
+        <path d="M18 10 L18 6" stroke="#c9a96e" stroke-width="0.8" stroke-linecap="round"/>
+        <path d="M18 30 L18 26" stroke="#c9a96e" stroke-width="0.8" stroke-linecap="round"/>
+        <path d="M26 18 L30 18" stroke="#c9a96e" stroke-width="0.8" stroke-linecap="round"/>
+        <path d="M6 18 L10 18" stroke="#c9a96e" stroke-width="0.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <span class="hero-eyebrow">Estética Premium · CDMX</span>
+
+    <h1 class="hero-title">
+      Realza tu<br>
+      <em>belleza natural</em>
+    </h1>
+    <p class="hero-title-sub">Girly Glow by Lizzy</p>
+
+    <p class="hero-subtitle">
+      Experiencias de belleza modernas, delicadas y personalizadas.
+      Cada tratamiento diseñado para revelar tu mejor versión.
+    </p>
+
+    <div class="hero-btns">
+      <a href="#reservar" class="btn-primary">Reservar cita</a>
+      <a href="#servicios" class="btn-secondary">Ver servicios</a>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <div class="strip"></div>
+
+  <!-- ── SERVICES ── -->
+  <section class="services-section" id="servicios">
+    <div class="services-header">
+      <div>
+        <span class="section-tag reveal">Nuestros tratamientos</span>
+        <h2 class="section-title reveal reveal-delay-1">Tu ritual de <em>belleza</em><br>comienza aquí</h2>
+      </div>
+      <div>
+        <p class="section-sub reveal reveal-delay-2">Cada servicio es una experiencia sensorial diseñada con técnicas modernas y productos premium para realzar tu luminosidad natural.</p>
+      </div>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#b5c9b0" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M6 20v-1a6 6 0 0112 0v1"/>
+            <path d="M9 12.5c0 1.5.5 2.5 1.5 3s2 .5 3 0 1.5-1.5 1.5-3"/>
+          </svg>
+        </div>
+        <h3 class="service-name">Faciales</h3>
+        <p class="service-desc">Limpiezas profundas, hidratación intensa y tratamientos anti-edad con técnicas de última generación.</p>
+        <a href="#reservar" class="service-link">Agendar</a>
+      </div>
+
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#b5c9b0" stroke-width="1.5" stroke-linecap="round">
+            <path d="M12 2C8 6 4 10 4 14a8 8 0 0016 0c0-4-4-8-8-12z"/>
+            <path d="M12 12v6M9 15l3-3 3 3"/>
+          </svg>
+        </div>
+        <h3 class="service-name">Skincare</h3>
+        <p class="service-desc">Rutinas personalizadas de cuidado de la piel con activos premium y diagnóstico profesional.</p>
+        <a href="#reservar" class="service-link">Agendar</a>
+      </div>
+
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#b5c9b0" stroke-width="1.5" stroke-linecap="round">
+            <path d="M2 12c2-4 5-6 10-6s8 2 10 6"/>
+            <path d="M2 12c2 4 5 6 10 6s8-2 10-6"/>
+            <circle cx="12" cy="12" r="2"/>
+            <path d="M7 6l-1-3M10 5l-.5-3M13 5l.5-3M17 6l1-3"/>
+          </svg>
+        </div>
+        <h3 class="service-name">Lashes</h3>
+        <p class="service-desc">Extensiones de pestañas en pelo a pelo, volumen o megavolumen para una mirada impactante.</p>
+        <a href="#reservar" class="service-link">Agendar</a>
+      </div>
+
+      <div class="service-card reveal reveal-delay-4">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#b5c9b0" stroke-width="1.5" stroke-linecap="round">
+            <path d="M8 3h8l2 6v10a2 2 0 01-2 2H8a2 2 0 01-2-2V9l2-6z"/>
+            <path d="M8 9h8M12 9v10"/>
+          </svg>
+        </div>
+        <h3 class="service-name">Nails</h3>
+        <p class="service-desc">Manicure y pedicure de lujo, nail art, gelish y esmaltado semipermanente con diseños únicos.</p>
+        <a href="#reservar" class="service-link">Agendar</a>
+      </div>
+
+      <div class="service-card reveal reveal-delay-5">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#b5c9b0" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+        </div>
+        <h3 class="service-name">Glow</h3>
+        <p class="service-desc">Tratamientos iluminadores con vitamina C, ácido hialurónico y luz LED para una piel radiante.</p>
+        <a href="#reservar" class="service-link">Agendar</a>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="strip"></div>
+
+  <!-- ── ABOUT ── -->
+  <section class="about-section" id="nosotras">
+    <div class="about-visual reveal">
+      <div class="about-card-big">
+        <span class="about-big-letter">G</span>
+      </div>
+      <div class="about-card-sm">
+        <span class="about-stat-num">500+</span>
+        <span class="about-stat-label">Clientas felices</span>
+      </div>
+      <div class="about-badge">
+        <span class="badge-icon">✦</span>
+        <div class="badge-text">
+          <strong>Calidad Premium</strong>
+          Productos certificados
+        </div>
+      </div>
+    </div>
+
+    <div class="about-content">
+      <span class="section-tag reveal">Nuestra filosofía</span>
+      <h2 class="section-title reveal reveal-delay-1">La belleza es<br>un <em>arte suave</em></h2>
+      <blockquote class="about-quote reveal reveal-delay-2">
+        "Cada tratamiento es una experiencia de lujo diseñada para revelar la mejor versión de ti."
+      </blockquote>
+      <p class="section-sub reveal reveal-delay-3">En Girly Glow by Lizzy creemos que la belleza nace desde adentro. Nuestra misión es potenciarla con técnicas modernas, productos premium y un toque personal que nos hace únicas.</p>
+      <div class="values-grid">
+        <div class="value-item reveal reveal-delay-2">
+          <h4 class="value-title">✦ Personalización</h4>
+          <p class="value-desc">Cada servicio adaptado a tu piel, tu estilo y tu esencia única.</p>
+        </div>
+        <div class="value-item reveal reveal-delay-3">
+          <h4 class="value-title">✦ Productos Premium</h4>
+          <p class="value-desc">Solo las mejores marcas y activos para resultados visibles.</p>
+        </div>
+        <div class="value-item reveal reveal-delay-4">
+          <h4 class="value-title">✦ Experiencia Glow</h4>
+          <p class="value-desc">Un ambiente de spa íntimo y sofisticado en cada visita.</p>
+        </div>
+        <div class="value-item reveal reveal-delay-5">
+          <h4 class="value-title">✦ Resultados Reales</h4>
+          <p class="value-desc">Transformaciones visibles desde la primera sesión.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"></div>
+
+  <!-- ── GALLERY ── -->
+  <section class="gallery-section" id="galeria">
+    <div class="gallery-header">
+      <span class="section-tag reveal">Transformaciones</span>
+      <h2 class="section-title reveal reveal-delay-1">Antes &amp; <em>después</em></h2>
+      <p class="section-sub reveal reveal-delay-2">Resultados reales de nuestras clientas. Cada imagen refleja dedicación, técnica y amor por la belleza.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item gallery-item--large reveal">
+        <div class="gallery-placeholder gp-1">
+          <span class="gallery-emoji">✨</span>
+          <span class="gallery-label-text">Glow Treatment</span>
+        </div>
+        <span class="gallery-label">Facial Premium</span>
+      </div>
+      <div class="gallery-item reveal reveal-delay-1">
+        <div class="gallery-placeholder gp-2">
+          <span class="gallery-emoji">💫</span>
+          <span class="gallery-label-text">Nail Art</span>
+        </div>
+        <span class="gallery-label">Nails</span>
+      </div>
+      <div class="gallery-item reveal reveal-delay-2">
+        <div class="gallery-placeholder gp-3">
+          <span class="gallery-emoji">🌿</span>
+          <span class="gallery-label-text">Skincare</span>
+        </div>
+        <span class="gallery-label">Skincare</span>
+      </div>
+      <div class="gallery-item gallery-item--wide reveal reveal-delay-1">
+        <div class="gallery-placeholder gp-4">
+          <span class="gallery-emoji">✦</span>
+          <span class="gallery-label-text">Lash Lift</span>
+        </div>
+        <span class="gallery-label">Lashes</span>
+      </div>
+      <div class="gallery-item reveal reveal-delay-3">
+        <div class="gallery-placeholder gp-5">
+          <span class="gallery-emoji">🌸</span>
+          <span class="gallery-label-text">Ritual Glow</span>
+        </div>
+        <span class="gallery-label">Ritual</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"></div>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section class="testimonials-section" id="testimonios">
+    <div class="testimonials-header">
+      <span class="section-tag reveal">Lo que dicen ellas</span>
+      <h2 class="section-title reveal reveal-delay-1">Historias de <em>glow</em></h2>
+      <p class="section-sub reveal reveal-delay-2">Más de 500 clientas han transformado su rutina de belleza con nosotras.</p>
+    </div>
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card reveal">
+        <div class="stars">
+          <div class="star"></div><div class="star"></div><div class="star"></div>
+          <div class="star"></div><div class="star"></div>
+        </div>
+        <p class="testimonial-text">"El facial de vitamina C cambió completamente mi piel. Salí literalmente brillando. ¡Es el mejor lugar de CDMX!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar av-1">S</div>
+          <div>
+            <p class="author-name">Sofía Martínez</p>
+            <p class="author-service">Glow Treatment</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="stars">
+          <div class="star"></div><div class="star"></div><div class="star"></div>
+          <div class="star"></div><div class="star"></div>
+        </div>
+        <p class="testimonial-text">"Las lashes quedaron perfectas, tan naturales y voluminosas. Lizzy es una artista. Nunca voy a ir a otro lugar."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar av-2">V</div>
+          <div>
+            <p class="author-name">Valentina López</p>
+            <p class="author-service">Extensiones Lashes</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-4">
+        <div class="stars">
+          <div class="star"></div><div class="star"></div><div class="star"></div>
+          <div class="star"></div><div class="star"></div>
+        </div>
+        <p class="testimonial-text">"El ambiente es divino, los productos huelen increíble y mi piel nunca había estado tan hidratada. ¡10/10!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar av-3">A</div>
+          <div>
+            <p class="author-name">Andrea Herrera</p>
+            <p class="author-service">Facial + Skincare</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="strip"></div>
+
+  <!-- ── INSTAGRAM ── -->
+  <section class="instagram-section" id="instagram">
+    <div class="instagram-header">
+      <div>
+        <span class="section-tag reveal">Instagram</span>
+        <h2 class="section-title reveal reveal-delay-1">Síguenos en<br><em>@girlyglow.lizzy</em></h2>
+      </div>
+      <a href="https://instagram.com" target="_blank" class="btn-secondary reveal">Ver perfil →</a>
+    </div>
+    <div class="instagram-grid">
+      <div class="insta-item reveal">
+        <div class="insta-placeholder ip-1"><span class="insta-icon">✨</span></div>
+      </div>
+      <div class="insta-item reveal reveal-delay-1">
+        <div class="insta-placeholder ip-2"><span class="insta-icon">🌿</span></div>
+      </div>
+      <div class="insta-item reveal reveal-delay-2">
+        <div class="insta-placeholder ip-3"><span class="insta-icon">💛</span></div>
+      </div>
+      <div class="insta-item reveal reveal-delay-3">
+        <div class="insta-placeholder ip-4"><span class="insta-icon">✦</span></div>
+      </div>
+      <div class="insta-item reveal reveal-delay-4">
+        <div class="insta-placeholder ip-5"><span class="insta-icon">🌸</span></div>
+      </div>
+      <div class="insta-item reveal reveal-delay-5">
+        <div class="insta-placeholder ip-6"><span class="insta-icon">💫</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"></div>
+
+  <!-- ── BOOKING ── -->
+  <section class="booking-section" id="reservar">
+    <div class="booking-header">
+      <span class="section-tag reveal">Agenda tu cita</span>
+      <h2 class="section-title reveal reveal-delay-1">Tu momento <em>glow</em><br>te espera</h2>
+      <p class="section-sub reveal reveal-delay-2">Reserva en minutos y experimenta el lujo de sentirte radiante.</p>
+    </div>
+
+    <form class="booking-form reveal reveal-delay-2" id="bookingForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="firstName">Nombre</label>
+          <input type="text" id="firstName" name="firstName" placeholder="Tu nombre" required/>
+        </div>
+        <div class="form-group">
+          <label for="lastName">Apellido</label>
+          <input type="text" id="lastName" name="lastName" placeholder="Tu apellido" required/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phone">Teléfono</label>
+          <input type="tel" id="phone" name="phone" placeholder="+52 55 0000 0000"/>
+        </div>
+        <div class="form-group">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tu@correo.com" required/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="service">Servicio</label>
+          <select id="service" name="service" required>
+            <option value="" disabled selected>Selecciona un servicio</option>
+            <option value="facial">Facial Premium</option>
+            <option value="skincare">Skincare Personalizado</option>
+            <option value="lashes">Extensiones de Lashes</option>
+            <option value="nails">Nails &amp; Nail Art</option>
+            <option value="glow">Glow Treatment</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="date">Fecha preferida</label>
+          <input type="date" id="date" name="date" required/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="message">Mensaje (opcional)</label>
+        <textarea id="message" name="message" placeholder="Cuéntame sobre tu piel o alguna preferencia especial..."></textarea>
+      </div>
+      <button type="submit" class="form-submit" id="formSubmit">
+        ✦ &nbsp; Solicitar cita
+      </button>
+    </form>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="footer-brand-name">Girly <span>Glow</span><br>by Lizzy</p>
+        <p class="footer-tagline">Estética premium donde la belleza natural se convierte en arte. CDMX.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" title="Instagram" aria-label="Instagram">ig</a>
+          <a href="#" class="social-link" title="WhatsApp" aria-label="WhatsApp">wa</a>
+          <a href="#" class="social-link" title="Facebook" aria-label="Facebook">fb</a>
+          <a href="#" class="social-link" title="TikTok" aria-label="TikTok">tk</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">Servicios</p>
+        <ul class="footer-links">
+          <li><a href="#servicios">Faciales</a></li>
+          <li><a href="#servicios">Skincare</a></li>
+          <li><a href="#servicios">Lashes</a></li>
+          <li><a href="#servicios">Nails</a></li>
+          <li><a href="#servicios">Glow Treatments</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">Info</p>
+        <ul class="footer-links">
+          <li><a href="#nosotras">Nosotras</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#testimonios">Reseñas</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">Contacto</p>
+        <ul class="footer-links">
+          <li><a href="#">CDMX, México</a></li>
+          <li><a href="#">WhatsApp</a></li>
+          <li><a href="#">Instagram DM</a></li>
+          <li><a href="mailto:hola@girlyglow.mx">hola@girlyglow.mx</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Girly Glow by Lizzy — Todos los derechos reservados</span>
+      <span>Hecho con <a href="#inicio">✦</a> para ti</span>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/cursor.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>

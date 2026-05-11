@@ -1,0 +1,145 @@
+/* ============================================================
+   booking.css — Reservation Form Section
+   Girly Glow by Lizzy
+   ============================================================ */
+
+.booking-section {
+  background: linear-gradient(
+    160deg,
+    var(--sage-pale)  0%,
+    var(--mint-soft)  50%,
+    var(--beige)      100%
+  );
+  text-align: center;
+}
+
+.booking-header {
+  margin-bottom: 60px;
+}
+
+.booking-header .section-sub {
+  margin: 0 auto;
+}
+
+/* ── Form Card ── */
+.booking-form {
+  max-width: 640px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(201, 169, 110, 0.20);
+  border-radius: var(--radius-lg);
+  padding: 56px;
+  box-shadow:
+    0 40px 80px rgba(181, 201, 176, 0.15),
+    0 8px 24px rgba(201, 169, 110, 0.08);
+  text-align: left;
+}
+
+/* ── Row ── */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+/* ── Group ── */
+.form-group {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group:last-child { margin-bottom: 0; }
+
+/* ── Label ── */
+.form-group label {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--text-mid);
+}
+
+/* ── Inputs ── */
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.80);
+  border: 1px solid rgba(181, 201, 176, 0.45);
+  border-radius: var(--radius-full);
+  padding: 14px 22px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--text-dark);
+  outline: none;
+  transition:
+    border-color var(--duration-base),
+    box-shadow   var(--duration-base),
+    background   var(--duration-base);
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: none;
+}
+
+.form-group textarea {
+  border-radius: var(--radius-sm);
+  resize: none;
+  height: 100px;
+  padding: 14px 22px;
+  cursor: none;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: var(--text-light);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 4px rgba(201, 169, 110, 0.12);
+  background: var(--white);
+}
+
+/* ── Submit Button ── */
+.form-submit {
+  width: 100%;
+  background: linear-gradient(135deg, var(--gold), var(--nude-warm));
+  color: var(--white);
+  border: none;
+  padding: 18px 40px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  cursor: none;
+  margin-top: 8px;
+  transition:
+    transform   var(--duration-base) var(--ease-smooth),
+    box-shadow  var(--duration-base),
+    background  var(--duration-base);
+}
+
+.form-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-gold);
+}
+
+.form-submit:active {
+  transform: translateY(0);
+}
+
+/* Success state toggled via JS */
+.form-submit.success {
+  background: linear-gradient(135deg, var(--sage), #9cb09a);
+}

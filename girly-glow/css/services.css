@@ -1,0 +1,144 @@
+/* ============================================================
+   services.css — Services Section
+   Girly Glow by Lizzy
+   ============================================================ */
+
+.services-section {
+  background: var(--white);
+}
+
+/* ── Header ── */
+.services-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  align-items: end;
+  margin-bottom: var(--space-2xl);
+}
+
+/* ── Grid ── */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+/* ── Card ── */
+.service-card {
+  background: linear-gradient(
+    160deg,
+    rgba(255, 255, 255, 0.9),
+    rgba(232, 240, 230, 0.4)
+  );
+  border: 1px solid rgba(181, 201, 176, 0.3);
+  border-radius: var(--radius-md);
+  padding: 40px 28px;
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--duration-base) var(--ease-smooth),
+              box-shadow var(--duration-base) var(--ease-smooth),
+              border-color var(--duration-base);
+  backdrop-filter: blur(10px);
+  cursor: none;
+}
+
+/* Hover overlay */
+.service-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(145deg, rgba(201,169,110,0.08), rgba(181,201,176,0.12));
+  opacity: 0;
+  transition: opacity var(--duration-base);
+}
+
+/* Bottom accent line */
+.service-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(to right, var(--sage), var(--gold-light));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--duration-base) var(--ease-smooth);
+  border-radius: 0 0 4px 4px;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(201, 169, 110, 0.3);
+}
+
+.service-card:hover::before { opacity: 1; }
+.service-card:hover::after  { transform: scaleX(1); }
+
+/* ── Icon ── */
+.service-icon {
+  width: 52px; height: 52px;
+  border-radius: 16px;
+  background: var(--sage-pale);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+  transition: background var(--duration-base), transform var(--duration-base) var(--ease-bounce);
+}
+
+.service-icon svg {
+  width: 24px; height: 24px;
+}
+
+.service-card:hover .service-icon {
+  background: var(--gold-pale);
+  transform: scale(1.08);
+}
+
+/* ── Text ── */
+.service-name {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+  letter-spacing: 0.02em;
+  position: relative;
+  z-index: 1;
+}
+
+.service-desc {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--text-mid);
+  line-height: 1.8;
+  letter-spacing: 0.04em;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ── Link ── */
+.service-link {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: gap var(--duration-base) var(--ease-smooth),
+              color var(--duration-base);
+  position: relative;
+  z-index: 1;
+}
+
+.service-link::after { content: '→'; }
+
+.service-card:hover .service-link {
+  gap: 14px;
+  color: var(--nude-warm);
+}

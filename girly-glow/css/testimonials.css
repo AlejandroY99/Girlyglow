@@ -1,0 +1,134 @@
+/* ============================================================
+   testimonials.css — Testimonials Section
+   Girly Glow by Lizzy
+   ============================================================ */
+
+.testimonials-section {
+  background: linear-gradient(160deg, var(--beige-warm) 0%, var(--bone) 100%);
+  text-align: center;
+}
+
+.testimonials-header {
+  margin-bottom: 70px;
+}
+
+.testimonials-header .section-sub {
+  margin: 0 auto;
+}
+
+/* ── Grid ── */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  text-align: left;
+}
+
+/* ── Card ── */
+.testimonial-card {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  padding: 40px 36px;
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--duration-base) var(--ease-smooth),
+              box-shadow var(--duration-base),
+              border-color var(--duration-base);
+}
+
+/* Decorative quote mark */
+.testimonial-card::before {
+  content: '\201C';
+  position: absolute;
+  top: -20px; right: 24px;
+  font-family: var(--font-serif);
+  font-size: 140px;
+  font-weight: 300;
+  color: var(--sage-light);
+  line-height: 1;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(201, 169, 110, 0.3);
+}
+
+/* ── Stars ── */
+.stars {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.star {
+  width: 14px; height: 14px;
+  background: var(--gold);
+  clip-path: polygon(
+    50% 0%, 61% 35%, 98% 35%,
+    68% 57%, 79% 91%, 50% 70%,
+    21% 91%, 32% 57%, 2% 35%, 39% 35%
+  );
+}
+
+/* ── Text ── */
+.testimonial-text {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--text-dark);
+  line-height: 1.75;
+  margin-bottom: 28px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ── Author ── */
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+  z-index: 1;
+}
+
+.author-avatar {
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--text-dark);
+  flex-shrink: 0;
+}
+
+.av-1 { background: linear-gradient(135deg, var(--sage-light), var(--mint)); }
+.av-2 { background: linear-gradient(135deg, var(--gold-pale),  var(--nude)); }
+.av-3 { background: linear-gradient(135deg, var(--mint-soft),  var(--sage-pale)); }
+
+.author-name {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text-dark);
+  letter-spacing: 0.05em;
+}
+
+.author-service {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  margin-top: 2px;
+}
